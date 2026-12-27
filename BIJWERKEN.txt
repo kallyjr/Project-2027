@@ -1,3 +1,7 @@
+KALMEIJER OS MOBIEL 14.0
+
+Vervang de bestaande webapp-bestanden in dezelfde GitHub Pages-repository. De serviceworker-cache is vernieuwd. Alle bestaande lokale/synchronisatiegegevens blijven behouden. Dag- en weekregistratie blijven invoerbaar, inclusief water. Maandreflectie is voortaan alleen beschikbaar op de laptop. Andere bestaande persoonlijke functies blijven beschikbaar.
+
 Kalmeijer OS Mobiel 12.0
 Maak eerst via Beheer een reservekopie van je telefoonregistraties. Upload index.html, manifest.json, sw.js en de bestaande icoonbestanden naar dezelfde bestaande Project-2027 GitHub Pages-map (zelfde website-adres). Geen gegevens wissen; de oude p2027-opslagsleutels blijven behouden. Open de pagina opnieuw met internet, eventueel tweemaal om de service worker te vernieuwen.
 Mijn leven bevat alle nieuwe onderdelen. Voor synchronisatie: kies op beide apparaten dezelfde aparte wachtzin en unieke synchronisatienaam. Handmatige versleutelde uitwisseling werkt zonder account. Voor automatische Google Drive-uitwisseling is een Web OAuth-client-ID met geautoriseerde oorsprong https://kallyjr.github.io en ingeschakelde Drive API nodig. Verbind eerst de telefoon, daarna de bestaande Drive-map op Windows. Beide apps moeten actief zijn voor automatische uitwisseling. De originele maandelijkse CSV blijft nodig voor Excel. Mobiele weergave van laptop-taken, notities en mindmaps is alleen-lezen.
