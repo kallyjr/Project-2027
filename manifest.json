@@ -1,10 +1,10 @@
 {
-  "name": "PROJECT 2027",
+  "name": "Kalmeijer OS \u00b7 Project 2027",
   "short_name": "Regiecentrum",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#101c2c",
-  "theme_color": "#101c2c",
+  "background_color": "#08111e",
+  "theme_color": "#08111e",
   "icons": [
     {
       "src": "icon-192.png",
